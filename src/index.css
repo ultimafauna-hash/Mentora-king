@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Outfit', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Natural Tones Premium Color Palette */
+  --color-ivory-orange: #FF8200;
+  --color-ivory-green: #006B3F;
+  --color-ivory-green-dark: #004d2d;
+  --color-premium-black: #1A1A1A;
+  --color-premium-gray: #4A4A4A;
+}
+
+/* Base resets & scrollbars for clean responsive mobile feel */
+body {
+  font-family: var(--font-sans);
+  background-color: #F5F2EE; /* Organic soft warm-gray desktop background */
+  color: #1A1A1A;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+/* Optimized smooth animations */
+.transition-card {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Hide standard scrollbars for a real App feel */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Simple mobile mockup wrapper to help viewers experience mobile design on desktop */
+.app-frame {
+  max-width: 480px;
+  min-height: 100vh;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #FDFCFB; /* Primary Natural Tones Off-White Background */
+  box-shadow: 0 10px 40px rgba(26, 26, 26, 0.05);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 481px) {
+  body {
+    background-color: #F4F2EE; /* Consistent Soft Organic Desktop Background */
+  }
+}
